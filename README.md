@@ -141,22 +141,18 @@ I also handled background refresh and shared app-widget state so prayer times an
 
 1. **Prayer Times**  
    Main daily view showing prayer times and the next-prayer countdown context.
-
-   ![VaktPray prayer times screen](./image/vaktpray/prayer-times.jpg)
+   <img src="image/vaktpray/prayer-times.jpg" height="800" width="400" alt="VaktPray prayer times screen]" />
 
 2. **Settings And Notification Preferences**  
    Configuration screen for app behavior, reminders, and prayer-specific settings.
-
-   ![VaktPray settings screen one](./image/vaktpray/settings-1.jpg)
+   <img src="image/vaktpray/settings-1.jpg" height="800" width="400" alt="VaktPray settings screen one" />
 
 3. **Additional Settings**  
    Extended options for tailoring the prayer schedule and notification experience.
-
-   ![VaktPray settings screen two](./image/vaktpray/settings-2.jpg)
+   <img src="image/vaktpray/settings-2.jpg" height="800" width="400" alt="VaktPray settings screen two" />
 
 4. **Widgets**  
    Home-screen and lock-screen widgets that surface the next prayer and countdown at a glance.
-
-   ![VaktPray widgets](./image/vaktpray/widgets.jpg)
+   <img src="image/vaktpray/widgets.jpg" height="800" width="400" alt="VaktPray widgets" />
 
 </details>
